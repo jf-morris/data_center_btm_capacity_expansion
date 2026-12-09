@@ -1,0 +1,6 @@
+T: 8760 # Number of Hours in the Year
+c_nse: 10000 # penalty of $10,000 per MWh of unmet demand (Value of lost load)
+eta: 0.9 # li-ion storage round-trip efficiency
+storage_duration: 4 # li-ion ratio of storage to power capacity in hours
+include_spatial_flex: 1 # Spatial flexibility 0=off, 1=on
+include_temporal_flex: 0 # Temporal flexibility 0=off, 1=on

@@ -1,0 +1,136 @@
+R_ID,Resource,technology,region,Zone,Region_Large,THERM,VRE,MUST_RUN,STOR,Existing_Cap_MW,Max_Cap_MW,Inv_Cost_per_MWyr,Fixed_OM_Cost_per_MWyr,Inv_Cost_per_MWhyr,Fixed_OM_Cost_per_MWhyr,Var_OM_Cost_per_MWh,Heat_Rate_MMBTU_per_MWh,Fuel,Emissions_Rate_kg_MWh,Ramp_Up_Percentage,Ramp_Dn_Percentage,Original Resource,Adj_Inv_Cost_per_MWyr,Adj_FOM_Cost_per_MWyr
+1,dc1_Battery,Battery,PJM_AP,1,Mid-Atlantic,0,0,0,1,0,-1.0,20152,6262,16053,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_AP_battery_moderate_0,84364,26222
+2,dc1_NGCC,NGCC,PJM_AP,1,Mid-Atlantic,1,0,0,0,0,-1.0,80596,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_AP_naturalgas_ccavgcf_moderate_0,80596,28000
+3,dc1_NGCT,NGCT,PJM_AP,1,Mid-Atlantic,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,10.67,natural gas,600.5,3.78,3.78,PJM_AP_natural_gas_fired_combustion_turbine_1,69890,13945
+4,dc1_Solar,Solar,PJM_AP,1,Mid-Atlantic,0,1,0,0,0,92652.7,67767,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_AP_utilitypv_class1_moderate_1,67767,17282
+5,dc1_Wind,Wind,PJM_AP,1,Mid-Atlantic,0,1,0,0,0,3880.8,89427,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_AP_landbasedwind_class3_moderate_1,89427,40367
+6,dc2_Battery,Battery,PJM_ATSI,2,Mid-Atlantic,0,0,0,1,0,-1.0,20152,6262,16053,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_ATSI_battery_moderate_0,84364,26222
+7,dc2_NGCC,NGCC,PJM_ATSI,2,Mid-Atlantic,1,0,0,0,0,-1.0,80596,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_ATSI_naturalgas_ccavgcf_moderate_0,80596,28000
+8,dc2_NGCT,NGCT,PJM_ATSI,2,Mid-Atlantic,1,0,0,0,0,-1.0,69890,9735,0,0,5.279,11.66,natural gas,600.5,3.78,3.78,PJM_ATSI_natural_gas_fired_combustion_turbine_1,69890,9735
+9,dc2_Solar,Solar,PJM_ATSI,2,Mid-Atlantic,0,1,0,0,0,27838.9,62363,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_ATSI_utilitypv_class1_moderate_1,62363,17282
+10,dc2_Wind,Wind,PJM_ATSI,2,Mid-Atlantic,0,1,0,0,0,748.8,80784,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_ATSI_landbasedwind_class3_moderate_1,80784,40367
+11,dc3_Battery,Battery,PJM_Dom,3,Mid-Atlantic,0,0,0,1,0,-1.0,20341,6262,16204,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_Dom_battery_moderate_0,85157,26222
+12,dc3_NGCC,NGCC,PJM_Dom,3,Mid-Atlantic,1,0,0,0,0,-1.0,90983,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_Dom_naturalgas_ccavgcf_moderate_0,90983,28000
+13,dc3_NGCT,NGCT,PJM_Dom,3,Mid-Atlantic,1,0,0,0,0,-1.0,69890,9701,0,0,5.279,11.15,natural gas,600.5,3.78,3.78,PJM_Dom_natural_gas_fired_combustion_turbine_1,69890,9701
+14,dc3_Solar,Solar,PJM_Dom,3,Mid-Atlantic,0,1,0,0,0,145786.2,65161,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_Dom_utilitypv_class1_moderate_1,65161,17282
+15,dc3_Wind,Wind,PJM_Dom,3,Mid-Atlantic,0,1,0,0,0,4214.5,115172,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_Dom_landbasedwind_class3_moderate_1,115172,40367
+16,dc4_Battery,Battery,PJM_EMAC,4,Mid-Atlantic,0,0,0,1,0,-1.0,20341,6262,16204,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_EMAC_battery_moderate_0,85157,26222
+17,dc4_NGCC,NGCC,PJM_EMAC,4,Mid-Atlantic,1,0,0,0,0,-1.0,98427,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_EMAC_naturalgas_ccavgcf_moderate_0,98427,28000
+18,dc4_NGCT,NGCT,PJM_EMAC,4,Mid-Atlantic,1,0,0,0,0,-1.0,69890,10224,0,0,5.279,12.25,natural gas,600.5,3.78,3.78,PJM_EMAC_natural_gas_fired_combustion_turbine_1,69890,10224
+19,dc4_Solar,Solar,PJM_EMAC,4,Mid-Atlantic,0,1,0,0,0,36524.1,70441,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_EMAC_utilitypv_class1_moderate_1,70441,17282
+20,dc4_Wind,Wind,PJM_EMAC,4,Mid-Atlantic,0,1,0,0,0,653.0,108300,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_EMAC_landbasedwind_class3_moderate_1,108300,40367
+21,dc5_Battery,Battery,PJM_PENE,5,Mid-Atlantic,0,0,0,1,0,-1.0,20341,6262,16204,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_PENE_battery_moderate_0,85157,26222
+22,dc5_NGCC,NGCC,PJM_PENE,5,Mid-Atlantic,1,0,0,0,0,-1.0,98427,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_PENE_naturalgas_ccavgcf_moderate_0,98427,28000
+23,dc5_NGCT,NGCT,PJM_PENE,5,Mid-Atlantic,1,0,0,0,0,-1.0,69890,11464,0,0,5.279,14.23,natural gas,600.5,3.78,3.78,PJM_PENE_natural_gas_fired_combustion_turbine_1,69890,11464
+24,dc5_Solar,Solar,PJM_PENE,5,Mid-Atlantic,0,1,0,0,0,23324.6,66937,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_PENE_utilitypv_class1_moderate_1,66937,17282
+25,dc5_Wind,Wind,PJM_PENE,5,Mid-Atlantic,0,1,0,0,0,1084.2,106925,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_PENE_landbasedwind_class3_moderate_1,106925,40367
+26,dc6_Battery,Battery,PJM_SMAC,6,Mid-Atlantic,0,0,0,1,0,-1.0,20341,6262,16204,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_SMAC_battery_moderate_0,85157,26222
+27,dc6_NGCC,NGCC,PJM_SMAC,6,Mid-Atlantic,1,0,0,0,0,-1.0,98427,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_SMAC_naturalgas_ccavgcf_moderate_0,98427,28000
+28,dc6_NGCT,NGCT,PJM_SMAC,6,Mid-Atlantic,1,0,0,0,0,-1.0,69890,12084,0,0,5.279,11.31,natural gas,600.5,3.78,3.78,PJM_SMAC_natural_gas_fired_combustion_turbine_1,69890,12084
+29,dc6_Solar,Solar,PJM_SMAC,6,Mid-Atlantic,0,1,0,0,0,6762.8,72920,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_SMAC_utilitypv_class1_moderate_1,72920,17282
+30,dc6_Wind,Wind,PJM_SMAC,6,Mid-Atlantic,0,1,0,0,0,50.2,124469,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_SMAC_landbasedwind_class3_moderate_1,124469,40367
+31,dc7_Battery,Battery,PJM_WMAC,7,Mid-Atlantic,0,0,0,1,0,-1.0,20341,6262,16204,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_WMAC_battery_moderate_0,85157,26222
+32,dc7_NGCC,NGCC,PJM_WMAC,7,Mid-Atlantic,1,0,0,0,0,-1.0,98427,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_WMAC_naturalgas_ccavgcf_moderate_0,98427,28000
+33,dc7_NGCT,NGCT,PJM_WMAC,7,Mid-Atlantic,1,0,0,0,0,-1.0,69890,12444,0,0,5.279,11.78,natural gas,600.5,3.78,3.78,PJM_WMAC_natural_gas_fired_combustion_turbine_1,69890,12444
+34,dc7_Solar,Solar,PJM_WMAC,7,Mid-Atlantic,0,1,0,0,0,33308.0,70179,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_WMAC_utilitypv_class1_moderate_1,70179,17282
+35,dc7_Wind,Wind,PJM_WMAC,7,Mid-Atlantic,0,1,0,0,0,1741.8,112146,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_WMAC_landbasedwind_class3_moderate_1,112146,40367
+36,dc8_Battery,Battery,PJM_West,8,Mid-Atlantic,0,0,0,1,0,-1.0,20152,6262,16053,4990,0.149,0.0,none,0.0,1.0,1.0,PJM_West_battery_moderate_0,84364,26222
+37,dc8_NGCC,NGCC,PJM_West,8,Mid-Atlantic,1,0,0,0,0,-1.0,80596,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,PJM_West_naturalgas_ccavgcf_moderate_0,80596,28000
+38,dc8_NGCT,NGCT,PJM_West,8,Mid-Atlantic,1,0,0,0,0,-1.0,69890,9878,0,0,5.279,12.91,natural gas,600.5,3.78,3.78,PJM_West_natural_gas_fired_combustion_turbine_1,69890,9878
+39,dc8_Solar,Solar,PJM_West,8,Mid-Atlantic,0,1,0,0,0,161845.6,64222,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_West_utilitypv_class1_moderate_1,64222,17282
+40,dc8_Wind,Wind,PJM_West,8,Mid-Atlantic,0,1,0,0,0,6013.3,84138,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,PJM_West_landbasedwind_class3_moderate_1,84138,40367
+41,dc9_Battery,Battery,ERC_REST,9,Texas,0,0,0,1,0,-1.0,20210,6262,16099,4990,0.149,0.0,none,0.0,1.0,1.0,ERC_REST_battery_moderate_0,84606,26222
+42,dc9_NGCC,NGCC,ERC_REST,9,Texas,1,0,0,0,0,-1.0,73412,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,ERC_REST_naturalgas_ccavgcf_moderate_0,73412,28000
+43,dc9_NGCT,NGCT,ERC_REST,9,Texas,1,0,0,0,0,-1.0,69890,10386,0,0,5.279,11.34,natural gas,600.5,3.78,3.78,ERC_REST_natural_gas_fired_combustion_turbine_1,69890,10386
+44,dc9_Solar,Solar,ERC_REST,9,Texas,0,1,0,0,0,958746.9,67007,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,ERC_REST_utilitypv_class1_moderate_1,67007,17282
+45,dc9_Wind,Wind,ERC_REST,9,Texas,0,1,0,0,0,92192.4,88953,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,ERC_REST_landbasedwind_class3_moderate_1,88953,40367
+46,dc10_Battery,Battery,ERC_WEST,10,Texas,0,0,0,1,0,-1.0,20210,6262,16099,4990,0.149,0.0,none,0.0,1.0,1.0,ERC_WEST_battery_moderate_0,84606,26222
+47,dc10_NGCC,NGCC,ERC_WEST,10,Texas,1,0,0,0,0,-1.0,73412,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,ERC_WEST_naturalgas_ccavgcf_moderate_0,73412,28000
+48,dc10_NGCT,NGCT,ERC_WEST,10,Texas,1,0,0,0,0,-1.0,69890,9701,0,0,5.279,14.89,natural gas,600.5,3.78,3.78,ERC_WEST_natural_gas_fired_combustion_turbine_1,69890,9701
+49,dc10_Solar,Solar,ERC_WEST,10,Texas,0,1,0,0,0,-1.0,67007,22623,0,0,0.0,10.34,none,0.0,1.0,1.0,ERC_WEST_solar_photovoltaic_1,67007,22623
+50,dc10_Wind,Wind,ERC_WEST,10,Texas,0,1,0,0,0,-1.0,88953,43000,0,0,0.0,10.34,none,0.0,1.0,1.0,ERC_WEST_onshore_wind_turbine_1,88953,43000
+51,dc11_Battery,Battery,ERC_PHDL,11,Texas,0,0,0,1,0,-1.0,20210,6262,16774,4990,0.149,0.0,none,0.0,1.0,1.0,ERC_PHDL_battery_moderate_0,87306,26222
+52,dc11_NGCC,NGCC,ERC_PHDL,11,Texas,1,0,0,0,0,-1.0,76874,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,ERC_PHDL_naturalgas_ccavgcf_moderate_0,76874,28000
+53,dc11_NGCT,NGCT,ERC_PHDL,11,Texas,1,0,0,0,0,-1.0,69890,10386,0,0,5.279,11.34,natural gas,600.5,3.78,3.78,ERC_REST_natural_gas_fired_combustion_turbine_1,69890,10386
+54,dc11_Solar,Solar,ERC_PHDL,11,Texas,0,1,0,0,0,380534.1792,67007,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,ERC_PHDL_utilitypv_class1_moderate_0_2_1,67007,17282
+55,dc11_Wind,Wind,ERC_PHDL,11,Texas,0,1,0,0,0,33590.14901,88953,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,ERC_PHDL_landbasedwind_class4_moderate_1,88953,40367
+56,dc12_Battery,Battery,WEC_CALN,12,West,0,0,0,1,0,-1.0,21043,6262,16763,4990,0.149,0.0,none,0.0,1.0,1.0,WEC_CALN_battery_moderate_0,88095,26222
+57,dc12_NGCC,NGCC,WEC_CALN,12,West,1,0,0,0,0,-1.0,110632,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WEC_CALN_naturalgas_ccavgcf_moderate_0,110632,28000
+58,dc12_NGCT,NGCT,WEC_CALN,12,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,10.9,natural gas,600.5,3.78,3.78,WEC_CALN_natural_gas_fired_combustion_turbine_1,69890,13945
+59,dc12_Solar,Solar,WEC_CALN,12,West,0,1,0,0,0,11583.4,67878,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_CALN_utilitypv_class1_moderate_1,67878,17282
+60,dc12_Wind,Wind,WEC_CALN,12,West,0,1,0,0,0,16.7,168325,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_CALN_landbasedwind_class3_moderate_1,168325,40367
+61,dc13_Battery,Battery,WEC_LADW,13,West,0,0,0,1,0,-1.0,21057,6262,16774,4990,0.149,0.0,none,0.0,1.0,1.0,WEC_LADW_battery_moderate_0,88153,26222
+62,dc13_NGCC,NGCC,WEC_LADW,13,West,1,0,0,0,0,-1.0,104053,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WEC_LADW_naturalgas_ccavgcf_moderate_0,104053,28000
+63,dc13_NGCT,NGCT,WEC_LADW,13,West,1,0,0,0,0,-1.0,69890,9980,0,0,5.279,9.66,natural gas,600.5,3.78,3.78,WEC_LADW_natural_gas_fired_combustion_turbine_1,69890,9980
+64,dc13_Solar,Solar,WEC_LADW,13,West,0,1,0,0,0,283.2,72287,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_LADW_utilitypv_class1_moderate_1,72287,17282
+65,dc13_Wind,Wind,WEC_LADW,13,West,0,1,0,0,0,-1.0,185514,43000,0,0,0.0,10.34,none,0.0,1.0,1.0,WEC_LADW_onshore_wind_turbine_1,185514,43000
+66,dc14_Battery,Battery,WEC_SDGE,14,West,0,0,0,1,0,-1.0,21057,6262,16774,4990,0.149,0.0,none,0.0,1.0,1.0,WEC_SDGE_battery_moderate_0,88153,26222
+67,dc14_NGCC,NGCC,WEC_SDGE,14,West,1,0,0,0,0,-1.0,104053,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WEC_SDGE_naturalgas_ccavgcf_moderate_0,104053,28000
+68,dc14_NGCT,NGCT,WEC_SDGE,14,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,11.1,natural gas,600.5,3.78,3.78,WEC_SDGE_natural_gas_fired_combustion_turbine_1,69890,13945
+69,dc14_Solar,Solar,WEC_SDGE,14,West,0,1,0,0,0,31490.4,94447,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_SDGE_utilitypv_class1_moderate_1,94447,17282
+70,dc14_Wind,Wind,WEC_SDGE,14,West,0,1,0,0,0,214.1,144850,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_SDGE_landbasedwind_class3_moderate_1,144850,40367
+71,dc15_Battery,Battery,WECC_SCE,15,West,0,0,0,1,0,-1.0,21057,6262,16774,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_SCE_battery_moderate_0,88153,26222
+72,dc15_NGCC,NGCC,WECC_SCE,15,West,1,0,0,0,0,-1.0,104053,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_SCE_naturalgas_ccavgcf_moderate_0,104053,28000
+73,dc15_NGCT,NGCT,WECC_SCE,15,West,1,0,0,0,0,-1.0,69890,13465,0,0,5.279,12.48,natural gas,600.5,3.78,3.78,WECC_SCE_natural_gas_fired_combustion_turbine_1,69890,13465
+74,dc15_Solar,Solar,WECC_SCE,15,West,0,1,0,0,0,26555.7,69308,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_SCE_utilitypv_class1_moderate_1,69308,17282
+75,dc15_Wind,Wind,WECC_SCE,15,West,0,1,0,0,0,979.8,140192,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_SCE_landbasedwind_class3_moderate_1,140192,40367
+76,dc16_Battery,Battery,WECC_MT,16,West,0,0,0,1,0,-1.0,20692,6262,16483,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_MT_battery_moderate_0,86624,26222
+77,dc16_NGCC,NGCC,WECC_MT,16,West,1,0,0,0,0,-1.0,85270,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_MT_naturalgas_ccavgcf_moderate_0,85270,28000
+78,dc16_NGCT,NGCT,WECC_MT,16,West,1,0,0,0,0,-1.0,69890,11464,0,0,5.279,13.36,natural gas,600.5,3.78,3.78,WECC_MT_natural_gas_fired_combustion_turbine_1,69890,11464
+79,dc16_Solar,Solar,WECC_MT,16,West,0,1,0,0,0,907404.8,74069,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_MT_utilitypv_class1_moderate_1,74069,17282
+80,dc16_Wind,Wind,WECC_MT,16,West,0,1,0,0,0,126051.6,120215,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_MT_landbasedwind_class3_moderate_1,120215,40367
+81,dc17_Battery,Battery,WEC_BANC,17,West,0,0,0,1,0,-1.0,21043,6262,16763,4990,0.149,0.0,none,0.0,1.0,1.0,WEC_BANC_battery_moderate_0,88095,26222
+82,dc17_NGCC,NGCC,WEC_BANC,17,West,1,0,0,0,0,-1.0,110632,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WEC_BANC_naturalgas_ccavgcf_moderate_0,110632,28000
+83,dc17_NGCT,NGCT,WEC_BANC,17,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,12.29,natural gas,600.5,3.78,3.78,WEC_BANC_natural_gas_fired_combustion_turbine_1,69890,13945
+84,dc17_Solar,Solar,WEC_BANC,17,West,0,1,0,0,0,149964.1,78237,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_BANC_utilitypv_class1_moderate_1,78237,17282
+85,dc17_Wind,Wind,WEC_BANC,17,West,0,1,0,0,0,639.8,185514,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WEC_BANC_landbasedwind_class3_moderate_1,185514,40367
+86,dc18_Battery,Battery,WECC_ID,18,West,0,0,0,1,0,-1.0,20838,6262,16600,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_ID_battery_moderate_0,87238,26222
+87,dc18_NGCC,NGCC,WECC_ID,18,West,1,0,0,0,0,-1.0,76787,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_ID_naturalgas_ccavgcf_moderate_0,76787,28000
+88,dc18_NGCT,NGCT,WECC_ID,18,West,1,0,0,0,0,-1.0,69890,11464,0,0,5.279,10.78,natural gas,600.5,3.78,3.78,WECC_ID_natural_gas_fired_combustion_turbine_1,69890,11464
+89,dc18_Solar,Solar,WECC_ID,18,West,0,1,0,0,0,349327.6,73662,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_ID_utilitypv_class1_moderate_1,73662,17282
+90,dc18_Wind,Wind,WECC_ID,18,West,0,1,0,0,0,27829.0,95916,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_ID_landbasedwind_class3_moderate_1,95916,40367
+91,dc19_Battery,Battery,WECC_NNV,19,West,0,0,0,1,0,-1.0,20838,6262,16600,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_NNV_battery_moderate_0,87238,26222
+92,dc19_NGCC,NGCC,WECC_NNV,19,West,1,0,0,0,0,-1.0,76787,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_NNV_naturalgas_ccavgcf_moderate_0,76787,28000
+93,dc19_NGCT,NGCT,WECC_NNV,19,West,1,0,0,0,0,-1.0,69890,11464,0,0,5.279,13.08,natural gas,600.5,3.78,3.78,WECC_NNV_natural_gas_fired_combustion_turbine_1,69890,11464
+94,dc19_Solar,Solar,WECC_NNV,19,West,0,1,0,0,0,489909.3,76527,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_NNV_utilitypv_class1_moderate_1,76527,17282
+95,dc19_Wind,Wind,WECC_NNV,19,West,0,1,0,0,0,37334.0,99954,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_NNV_landbasedwind_class3_moderate_1,99954,40367
+96,dc20_Battery,Battery,WECC_SNV,20,West,0,0,0,1,0,-1.0,20458,6262,16297,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_SNV_battery_moderate_0,85646,26222
+97,dc20_NGCC,NGCC,WECC_SNV,20,West,1,0,0,0,0,-1.0,72633,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_SNV_naturalgas_ccavgcf_moderate_0,72633,28000
+98,dc20_NGCT,NGCT,WECC_SNV,20,West,1,0,0,0,0,-1.0,69890,10000,0,0,5.279,11.58,natural gas,600.5,3.78,3.78,WECC_SNV_natural_gas_fired_combustion_turbine_1,69890,10000
+99,dc20_Solar,Solar,WECC_SNV,20,West,0,1,0,0,0,514072.2,77120,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_SNV_utilitypv_class1_moderate_1,77120,17282
+100,dc20_Wind,Wind,WECC_SNV,20,West,0,1,0,0,0,48167.4,98490,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_SNV_landbasedwind_class3_moderate_1,98490,40367
+101,dc21_Battery,Battery,WECC_UT,21,West,0,0,0,1,0,-1.0,20838,6262,16600,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_UT_battery_moderate_0,87238,26222
+102,dc21_NGCC,NGCC,WECC_UT,21,West,1,0,0,0,0,-1.0,76787,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_UT_naturalgas_ccavgcf_moderate_0,76787,28000
+103,dc21_NGCT,NGCT,WECC_UT,21,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,11.11,natural gas,600.5,3.78,3.78,WECC_UT_natural_gas_fired_combustion_turbine_1,69890,13945
+104,dc21_Solar,Solar,WECC_UT,21,West,0,1,0,0,0,331209.0,78462,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_UT_utilitypv_class1_moderate_1,78462,17282
+105,dc21_Wind,Wind,WECC_UT,21,West,0,1,0,0,0,33261.5,101748,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_UT_landbasedwind_class3_moderate_1,101748,40367
+106,dc22_Battery,Battery,WECC_PNW,22,West,0,0,0,1,0,-1.0,20692,6262,16483,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_PNW_battery_moderate_0,86624,26222
+107,dc22_NGCC,NGCC,WECC_PNW,22,West,1,0,0,0,0,-1.0,85270,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_PNW_naturalgas_ccavgcf_moderate_0,85270,28000
+108,dc22_NGCT,NGCT,WECC_PNW,22,West,1,0,0,0,0,-1.0,69890,11040,0,0,5.279,12.14,natural gas,600.5,3.78,3.78,WECC_PNW_natural_gas_fired_combustion_turbine_1,69890,11040
+109,dc22_Solar,Solar,WECC_PNW,22,West,0,1,0,0,0,172318.8,74306,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_PNW_utilitypv_class1_moderate_1,74306,17282
+110,dc22_Wind,Wind,WECC_PNW,22,West,0,1,0,0,0,24460.3,117789,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_PNW_landbasedwind_class3_moderate_1,117789,40367
+111,dc23_Battery,Battery,WECC_CO,23,West,0,0,0,1,0,-1.0,20035,6262,15959,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_CO_battery_moderate_0,83871,26222
+112,dc23_NGCC,NGCC,WECC_CO,23,West,1,0,0,0,0,-1.0,68391,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_CO_naturalgas_ccavgcf_moderate_0,68391,28000
+113,dc23_NGCT,NGCT,WECC_CO,23,West,1,0,0,0,0,-1.0,69890,10552,0,0,5.279,11.89,natural gas,600.5,3.78,3.78,WECC_CO_natural_gas_fired_combustion_turbine_1,69890,10552
+114,dc23_Solar,Solar,WECC_CO,23,West,0,1,0,0,0,575739.4,71843,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_CO_utilitypv_class1_moderate_1,71843,17282
+115,dc23_Wind,Wind,WECC_CO,23,West,0,1,0,0,0,113655.5,93549,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_CO_landbasedwind_class3_moderate_1,93549,40367
+116,dc24_Battery,Battery,WECC_WY,24,West,0,0,0,1,0,-1.0,20838,6262,16600,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_WY_battery_moderate_0,87238,26222
+117,dc24_NGCC,NGCC,WECC_WY,24,West,1,0,0,0,0,-1.0,76787,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_WY_naturalgas_ccavgcf_moderate_0,76787,28000
+118,dc24_NGCT,NGCT,WECC_WY,24,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,12.16,natural gas,600.5,3.78,3.78,WECC_WY_natural_gas_fired_combustion_turbine_1,69890,13945
+119,dc24_Solar,Solar,WECC_WY,24,West,0,1,0,0,0,580121.2,71390,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_WY_utilitypv_class1_moderate_1,71390,17282
+120,dc24_Wind,Wind,WECC_WY,24,West,0,1,0,0,0,98542.8,91370,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_WY_landbasedwind_class3_moderate_1,91370,40367
+121,dc25_Battery,Battery,WECC_AZ,25,West,0,0,0,1,0,-1.0,20458,6262,16297,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_AZ_battery_moderate_0,85646,26222
+122,dc25_NGCC,NGCC,WECC_AZ,25,West,1,0,0,0,0,-1.0,72633,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_AZ_naturalgas_ccavgcf_moderate_0,72633,28000
+123,dc25_NGCT,NGCT,WECC_AZ,25,West,1,0,0,0,0,-1.0,69890,11792,0,0,5.279,14.38,natural gas,600.5,3.78,3.78,WECC_AZ_natural_gas_fired_combustion_turbine_1,69890,11792
+124,dc25_Solar,Solar,WECC_AZ,25,West,0,1,0,0,0,290428.0,65912,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_AZ_utilitypv_class1_moderate_1,65912,17282
+125,dc25_Wind,Wind,WECC_AZ,25,West,0,1,0,0,0,32514.4,92418,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_AZ_landbasedwind_class3_moderate_1,92418,40367
+126,dc26_Battery,Battery,WECC_NM,26,West,0,0,0,1,0,-1.0,20458,6262,16297,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_NM_battery_moderate_0,85646,26222
+127,dc26_NGCC,NGCC,WECC_NM,26,West,1,0,0,0,0,-1.0,72633,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_NM_naturalgas_ccavgcf_moderate_0,72633,28000
+128,dc26_NGCT,NGCT,WECC_NM,26,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,12.34,natural gas,600.5,3.78,3.78,WECC_NM_natural_gas_fired_combustion_turbine_1,69890,13945
+129,dc26_Solar,Solar,WECC_NM,26,West,0,1,0,0,0,918699.3,72925,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_NM_utilitypv_class1_moderate_1,72925,17282
+130,dc26_Wind,Wind,WECC_NM,26,West,0,1,0,0,0,140885.2,95494,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_NM_landbasedwind_class3_moderate_1,95494,40367
+131,dc27_Battery,Battery,WECC_IID,27,West,0,0,0,1,0,-1.0,21057,6262,16774,4990,0.149,0.0,none,0.0,1.0,1.0,WECC_IID_battery_moderate_0,88153,26222
+132,dc27_NGCC,NGCC,WECC_IID,27,West,1,0,0,0,0,-1.0,104053,28000,0,0,1.999,6.36,natural gas,336.5,0.64,0.64,WECC_IID_naturalgas_ccavgcf_moderate_0,104053,28000
+133,dc27_NGCT,NGCT,WECC_IID,27,West,1,0,0,0,0,-1.0,69890,13945,0,0,5.279,16.39,natural gas,600.5,3.78,3.78,WECC_IID_natural_gas_fired_combustion_turbine_1,69890,13945
+134,dc27_Solar,Solar,WECC_IID,27,West,0,1,0,0,0,44098.0,70471,17282,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_IID_utilitypv_class1_moderate_1,70471,17282
+135,dc27_Wind,Wind,WECC_IID,27,West,0,1,0,0,0,1839.8,142600,40367,0,0,0.0,0.0,none,0.0,1.0,1.0,WECC_IID_landbasedwind_class3_moderate_1,142600,40367
